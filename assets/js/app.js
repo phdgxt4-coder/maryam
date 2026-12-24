@@ -87,7 +87,9 @@
     if (player) player.style.opacity = ".45";
   }
 
-  /* 1. the index the workflow writes, 2. GitHub's own listing, 3. likely names */
+  /* 1. the index the workflow writes, 2. GitHub's own listing, 3. likely names
+     The listing is treated as authoritative when it answers: an empty folder means
+     "no song yet", not "keep guessing", so a quiet page makes no failed requests. */
   function findSong() {
     var manifest = encodeURI(DIR + "index.json") + "?v=" + Date.now();
     return fetch(manifest, { cache: "no-store" })
@@ -108,11 +110,11 @@
     if (!owner || !repo) return tryNames();
     var url = "https://api.github.com/repos/" + owner + "/" + repo + "/contents/" + encodeURIComponent("اغنيه");
     return fetch(url, { headers: { Accept: "application/vnd.github+json" } })
-      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error("listing unavailable")); })
       .then(function (list) {
-        if (!Array.isArray(list)) return tryNames();
+        if (!Array.isArray(list)) return null;
         var names = list.map(function (x) { return x.name; }).filter(isAudio).sort();
-        return names.length ? DIR + names[0] : tryNames();
+        return names.length ? DIR + names[0] : null;
       })
       .catch(tryNames);
   }
