@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<path d="M200 370 C200 300 198 220 200 60" fill="none" stroke="#E3BE7C" stroke-opacity=".55" stroke-width="1.1"/>
+<path d="M200 340 C224 334 241 320 248 310" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="235" cy="318" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(-25 235 318)"/>
+<path d="M200 306 C177 300 161 286 154 276" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="167" cy="284" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(25 167 284)"/>
+<path d="M200 272 C221 266 235 252 241 242" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="230" cy="250" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(-25 230 250)"/>
+<path d="M200 238 C171 232 151 218 143 208" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="159" cy="216" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(25 159 216)"/>
+<path d="M200 204 C219 198 232 184 238 174" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="227" cy="182" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(-25 227 182)"/>
+<path d="M200 170 C175 164 158 150 151 140" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="165" cy="148" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(25 165 148)"/>
+<path d="M200 136 C229 130 249 116 258 106" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="242" cy="114" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(-25 242 114)"/>
+<path d="M200 102 C180 96 166 82 160 72" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="171" cy="80" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(25 171 80)"/>
+<path d="M200 68 C225 62 243 48 250 38" fill="none" stroke="#E3BE7C" stroke-opacity=".42" stroke-width=".9"/>
+<ellipse cx="236" cy="46" rx="9" ry="4.2" fill="#E3A0A2" opacity=".22" transform="rotate(-25 236 46)"/>
+</svg>
